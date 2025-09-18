@@ -1,0 +1,80 @@
+@media (max-width: 768px) {
+.logo-type h1 {
+font-size: 12px;
+  }
+.logo-type small {
+font-size: 9px;
+  }
+ul li a {
+font-size: 12px !important;
+padding: 5px 15px !important;
+  }
+.myform {
+display: flex;
+flex-direction: column;
+gap: 10px;
+}
+.myform input[type="text"] {
+padding: 12px 20px;
+font-size: 14px;
+  }
+  .myform input[type="button"] {
+position: static;
+padding: 10px;
+border-radius: 20px;
+font-size: 14px;
+width: 100%;
+}
+.forecast-container {
+flex-direction: column;
+}
+.forecast-container .col-lg-4 {
+width: 100%;
+}
+.forecast.today .forecast-content {
+padding: 40px 20px; 
+}
+.forecast .forecast-content {
+padding: 20px 10px;
+}
+.forecast.today .degree .num {
+font-size: 40px;
+}
+.forecast .forecast-content .degree {
+font-size: 20px;
+}
+.custom,
+.next_Cond_text {
+margin: 10px 0;
+}
+.footerRow {
+flex-direction: column;
+gap: 20px;
+}
+.social {
+justify-content: center;
+  }
+}
+@media (max-width: 992px) {
+  .navbar-collapse {
+    background-color: #1E202B; 
+    padding: 15px;
+    border-radius: 10px;
+    width: 100%;
+  }
+  .navbar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+    text-align: center;
+  }
+  .navbar-nav .nav-link {
+    font-size: 16px;
+    color: #fff !important;
+    display: block;
+    width: 95%;
+  }
+  .navbar-nav .nav-link.current {
+    color: #009ad8 !important;
+  }
+}

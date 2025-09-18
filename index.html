@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <!--====== Link Font Family====== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bree+Serif&display=swap" rel="stylesheet">
+<!--====== Link Font Awesome====== -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<!--====== Link Bootstrap-css====== -->
+ <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+<!--====== Link css====== -->
+<link rel="stylesheet" href="./assets/css/style.css">
+<link rel="stylesheet" href="./assets/css/media.css">
+</head>
+  <body>
+    <section id="home" class="home">
+        <!--========================= navbar========================= -->
+        <nav class="navbar navbar-expand-lg">
+            <div class="container navbar">
+                <a class="navbar-brand d-flex align-items-center g-5" href="#">
+                    <img src="./assets/images/logo@2x.png" alt="logo">
+                    <div class="logo-type d-flex flex-column lh-1">
+                        <h1 class="site-title m-0 p-0">Weather</h1>
+                        <small class="site-description">tagline goes here</small>
+                    </div>
+                </a>
+         <!-- ==========================links============================== -->
+               <button class="navbar-toggler" type="button" 
+        data-bs-toggle="collapse" 
+        data-bs-target="#navbarSupportedContent" 
+        aria-controls="navbarSupportedContent" 
+        aria-expanded="false" 
+        aria-label="Toggle navigation">
+  <span class="navbar-toggler-icon"></span>
+</button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link current" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mylink" href="#">News</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mylink" href="#">Live cameras</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mylink" href="#">Photos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mylink" href="#">Conatct</a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+      <!--===================================home============================== -->
+        <div class="banner ">
+            <div class="container">
+                <form class="myform">
+                    <input type="text" placeholder="Find your location..." id="search">
+                    <input type="button" value="Find" id="searchBtn">
+                </form>
+            </div>
+        </div>
+        <div class="forecast-table p-5 ">
+            <div class="container">
+                <div class="" id="forecast">
+                  
+                    <div class="row p-0 m-0 forecast-container">
+                        <div class="col-md-12 col-lg-4 p-0">
+                            <div class="today forecast">
+                                <div class="forecast-header d-flex justify-content-between align-items-center" id="today">
+                                    <div id="today_day"></div>
+                                    <div>
+                                        <span id="today_Number" class="m-0 p-0"></span>
+                                        <p id="today_month" class="d-inline-block"></p>
+
+                                    </div>
+                                </div>
+                                <div class="forecast-content" id="current">
+                                    <div id="location" class="location"></div>
+                                    <div class="degree d-flex justify-content-between align-items-center">
+                                        <div class="num"><span id="todays_temp"></span><sup>o</sup>C</div>
+
+                                        <div class="forecast-icon">
+                                            <img id="todays_Cond_img" src="" alt="" width="90">
+                                        </div>
+
+                                    </div>
+                                    <div id="todayConditionText" class="custom"></div>
+                                    <span><img src="./assets/images/icon-umberella.png" alt="" width="21" height="21"><span id="humidity"></span></span>
+                                    <span><img src="./assets/images/icon-wind.png" alt="" width="23" height="21"><span id="wind"></span></span>
+                                    <span><img src="./assets/images/icon-compass.png" alt="" width="21" height="21"><span id="windDirection"></span></span>
+                                </div>
+                            </div>
+                        </div>
+                      
+                        <div class="col-md-12 col-lg-4 p-0">
+                            <div class="next h-100">
+                                <div class="forecast">
+                                    <div class="forecast-header">
+                                        <div class="nextDay"></div>
+                                    </div>
+                                    <div class="forecast-content">
+                                        <div class="row">
+                                            <div class="col-12">
+                                                <div class="forecast-icon">
+                                                    <img class="next_Cond_img" src="" alt="" width="48">
+                                                </div>
+                                            </div>
+                                            <div class="col-12">
+                                                <div class="degree"><span class="nextMaxTemp"></span><sup>o</sup>C</div>
+                                            </div>
+                                            <div class="col-12"><small><span class="nextMinTemp"></span><sup>o</sup></small></div>
+                                            <div class="col-12">
+                                                <div class="custom">
+                                                    <p class="next_Cond_text"></p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    
+                        <div class="col-md-12 col-lg-4 p-0">
+                            <div class="forecast">
+                                <div class="forecast-header">
+                                    <div class="nextDay"></div>
+                                </div>
+                                <div class="forecast-content">
+                                    <div class="forecast-icon">
+                                        <img class="next_Cond_img" src="" alt="" width="48">
+                                    </div>
+                                    <div class="degree"><span class="nextMaxTemp"></span><sup>o</sup>C</div>
+                                    <small><span class="nextMinTemp"></span><sup>o</sup></small>
+                                    <div class="custom">
+                                        <p class="next_Cond_text"></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+     <!-- ======================footer=================== -->
+        <footer class="footer">
+            <div class="container">
+                <div class="row footerRow">
+                    <div class="col-md-8">
+                        <form class="subscribtion">
+                            <input type="email"    name="email"  placeholder="Enter your email To subscribe...">
+                            <input type="Submit" value="Subscribe" id="subscribeBtn">
+                        </form>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="social">
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-google-plus"></i></a>
+                            <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <p class="mt-4">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+            </div>
+        </footer>
+    </section>
+
+<!--====== Link Bootstrap-js====== -->
+<script src="./assets/js/bootstrap.bundle.min.js"></script>  
+<!-- main js -->
+<script src="./assets/js/main.js"></script>    
+</body>
+</html>
